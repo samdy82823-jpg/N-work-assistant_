@@ -11,13 +11,13 @@ Version：1.0.0
 // ===== ERJING TOOLS 設定 =====
 
 // 活動名稱
-const eventName = "得利週";
+const eventName = "迎新得利";
 
 // 限期點數開始
-const eventStart = "2026/08/10";
+const eventStart = "2027/01/13";
 
 // 限期點數結束
-const eventEnd = "2026/08/30";
+const eventEnd = "2027/02/28";
 
 // 一般點數到期
-const normalExpire = "2027/12/31";
+const normalExpire = "2028/12/31";
